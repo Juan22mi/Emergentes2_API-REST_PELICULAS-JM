@@ -1,0 +1,37 @@
+GET http://127.0.0.1:5000/peliculas
+
+###
+GET http://127.0.0.1:5000/peliculas/2
+
+###
+POST http://127.0.0.1:5000/peliculas
+Content-Type: application/json
+
+{
+    "titulo":"Titanic",
+    "genero":"Drama",
+    "calificacion":9.5
+}
+
+###
+POST http://127.0.0.1:5000/peliculas
+Content-Type: application/json
+
+{
+    "titulo":"Backroom",
+    "genero":"Terror",
+    "calificacion":9.0
+}
+
+###
+PUT http://127.0.0.1:5000/peliculas/1
+Content-Type: application/json
+
+{
+    "titulo":"Avatar",
+    "genero":"Ciencia Ficcion",
+    "calificacion":9.8
+}
+
+###
+DELETE http://127.0.0.1:5000/peliculas/1
